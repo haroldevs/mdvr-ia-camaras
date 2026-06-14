@@ -1,0 +1,7 @@
+paths:
+  ch3:
+    source: publisher
+    runOnInit: >-
+      ffmpeg -stream_loop -1 -re -i ../assets/buss-001.mp4
+      -map 0:v:0 -map 0:a:0? -c copy -f rtsp rtsp://127.0.0.1:$RTSP_PORT/$MTX_PATH
+    runOnInitRestart: yes

@@ -1,0 +1,9 @@
+services:
+  ia-camera:
+    build: .
+    env_file:
+      - .env
+    restart: unless-stopped
+    volumes:
+      - ./processed:/app/processed
+      - ./logs:/app/logs

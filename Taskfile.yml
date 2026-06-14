@@ -1,0 +1,25 @@
+# yaml-language-server: $schema=https://taskfile.dev/schema.json
+
+version: "3"
+
+vars:
+  GREETING: Hello, world!
+
+tasks:
+  default:
+    desc: Print a greeting message
+    cmds:
+      - echo "{{.GREETING}}"
+    silent: true
+
+  run:
+    cmds:
+      - uv run fastapi run main.py
+
+  dev:
+    cmds:
+      - uv run fastapi dev
+
+  format:
+    cmds:
+      - uv format

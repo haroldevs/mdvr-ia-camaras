@@ -1,0 +1,16 @@
+{
+  "video": "uso-celular.mp4",
+  "generated_at": "2026-06-13T19:23:30+00:00",
+  "event_count": 1,
+  "events": [
+    {
+      "type": "phone_use",
+      "subtype": "phone",
+      "timestamp_s": 4.0,
+      "frame_index": 4,
+      "details": {
+        "phone_confidence": 0.427
+      }
+    }
+  ]
+}

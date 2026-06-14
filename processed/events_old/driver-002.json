@@ -1,0 +1,17 @@
+{
+  "video": "driver-002.mp4",
+  "generated_at": "2026-06-13T19:22:11+00:00",
+  "event_count": 1,
+  "events": [
+    {
+      "type": "yawn",
+      "subtype": "yawn",
+      "timestamp_s": 17.0,
+      "frame_index": 17,
+      "details": {
+        "confidence": 0.575,
+        "consecutive_samples": 4
+      }
+    }
+  ]
+}
